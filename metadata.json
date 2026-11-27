@@ -1,0 +1,6 @@
+{
+  "name": "College Event Registration System",
+  "description": "A professional college event management and registration platform for students and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
